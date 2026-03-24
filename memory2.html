@@ -1,0 +1,351 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Our Story 💖</title>
+
+<script src="https://unpkg.com/page-flip/dist/js/page-flip.browser.js"></script>
+
+<style>
+body{
+    margin:0;
+    height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    background:linear-gradient(135deg,#ff9ad5,#c77dff);
+    font-family:Poppins,sans-serif;
+    overflow:hidden;
+}
+
+/* BOOK */
+#book{
+    width:95vw;
+    max-width:420px;
+    height:80vh;
+}
+
+/* PAGE BASE */
+.page{
+    width:100%;
+    height:100%;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    overflow:hidden;
+}
+
+/* CARD STYLE (NEW DESIGN) */
+.page-content{
+    width:100%;
+    height:100%;
+    border-radius:20px;
+    overflow:hidden;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    background:rgba(255,255,255,0.95);
+    box-shadow:0 10px 25px rgba(0,0,0,0.15);
+}
+
+/* IMAGE */
+.img img{
+    width:100%;
+    height:100%;
+    object-fit:cover;
+}
+
+/* TEXT */
+.text{
+    padding:25px;
+}
+
+.text-content{
+    width:100%;
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+}
+
+/* HEADING */
+h3{
+    color:#ff4d94;
+    font-size:12px;
+    margin-bottom:10px;
+}
+
+/* PARAGRAPH */
+p{
+    font-size:10px;
+    line-height:1.6;
+    color:#444;
+    max-width:90%;
+}
+
+/* COVER */
+.cover{
+    background:linear-gradient(135deg,#c77dff,#ff9ad5);
+    color:white;
+    font-size:20px;
+    text-align:center;
+    animation: glow 2s infinite alternate;
+}
+
+/* GLOW */
+@keyframes glow {
+    from { box-shadow: 0 0 10px #fff; }
+    to { box-shadow: 0 0 25px #ff9ad5; }
+}
+
+/* HEARTS */
+.heart{
+    position:absolute;
+    bottom:-20px;
+    font-size:20px;
+    animation: floatUp 6s linear infinite;
+    pointer-events:none;
+    opacity:0.5;
+}
+
+@keyframes floatUp{
+    0%{ transform:translateY(0); opacity:1; }
+    100%{ transform:translateY(-100vh); opacity:0; }
+}
+
+/* MUSIC BUTTON (FIXED DESIGN) */
+.music-btn{
+    position:fixed;
+    bottom:20px;
+    right:20px;
+    background:rgba(255,255,255,0.9);
+    border:none;
+    border-radius:50%;
+    width:50px;
+    height:50px;
+    font-size:18px;
+    cursor:pointer;
+    box-shadow:0 4px 15px rgba(0,0,0,0.2);
+    transition:0.3s;
+}
+
+.music-btn:hover{
+    transform:scale(1.1);
+}
+</style>
+</head>
+
+<body>
+
+<!-- 🎵 MUSIC -->
+<audio id="music" loop>
+    <source src="music.mp3" type="audio/mpeg">
+</audio>
+
+<button class="music-btn" onclick="toggleMusic()">🎵</button>
+
+<div id="book">
+
+    <!-- COVER -->
+    <div class="page">
+        <div class="page-content cover">
+            📕 Tap / Swipe to Open 💖
+        </div>
+    </div>
+
+    <!-- IMAGE -->
+    <div class="page">
+        <div class="page-content img">
+            <img src="photo/g1.png">
+        </div>
+    </div>
+
+    <!-- TEXT -->
+    <div class="page">
+        <div class="page-content text">
+            <div class="text-content">
+                <h3>20 November 2024</h3>
+                <p class="typing">
+                Us din India vs Australia ka match tha…<br><br>
+                India Australia ke paas haar gaya…<br>
+                Aur,<br>
+                Main toh tumhare paas haar gaya tha… ❤️
+                </p>
+            </div>
+        </div>
+    </div>
+
+    <!-- IMAGE -->
+    <div class="page">
+        <div class="page-content img">
+            <img src="photo/birth.png">
+        </div>
+    </div>
+
+    <!-- TEXT -->
+    <div class="page">
+        <div class="page-content text">
+            <div class="text-content">
+                <h3>26 December 2024</h3>
+                <p class="typing">
+                Woh din mera birthday tha…<br><br>
+                Main sirf ek wish ka intezaar kar raha tha…<br>
+                Tumhari wish ka…<br><br>
+                Aur jab tumne wish kiya…<br>
+                Woh meri zindagi ka sabse khoobsurat birthday ban gaya…
+                </p>
+            </div>
+        </div>
+    </div>
+
+    <!-- IMAGE -->
+    <div class="page">
+        <div class="page-content img">
+            <img src="photo/child.png">
+        </div>
+    </div>
+
+    <!-- TEXT -->
+    <div class="page">
+        <div class="page-content text">
+            <div class="text-content">
+                <h3>🌸 The Child Moment</h3>
+                <p class="typing">
+                Mujhe date yaad nahi…<br><br>
+                Jab tum ek bacche ko lekar mere paas aayi thi…<br><br>
+                Mujhe aisa laga jaise…<br>
+                Hum dono ek saath hain… 😊
+                </p>
+            </div>
+        </div>
+    </div>
+  
+     <div class="page">
+        <div class="page-content img">
+            <img src="photo/name.png">
+        </div>
+    </div>
+
+     <div class="page">
+        <div class="page-content text">
+            <div class="text-content">
+                <h3>Her Calling Your Name</h3>
+                <p class="typing">
+                Ek din tumne mera naam liya… <br>
+                Bas ek simple sa pal tha… <br>
+                Par mere liye bahut khaas ban gaya…<br>
+                 Us din ke baad… <br>
+                  Mera naam bhi mujhe pyara lagne laga… ❤️<br>
+                </p>
+            </div>
+        </div>
+    </div>
+
+    <div class="page">
+        <div class="page-content img">
+            <img src="photo/hindi.png">
+        </div>
+    </div>
+
+    <div class="page">
+        <div class="page-content text">
+            <div class="text-content">
+                <h3>Hindi Class Moment</h3>
+                <p class="typing">
+                Yaad hai woh din… <br>
+                Jab tumne mujhe kaha tha: "Answer malum hai toh bolna nai Hameed…" <br>
+                 Sabke liye woh ek chhota sa moment tha… <br>
+                 Par mere liye… <br>
+                 Woh sabse khaas tha… <br>
+                </p>
+            </div>
+        </div>
+    </div>
+
+
+    <!-- END -->
+    <div class="page">
+        <div class="page-content cover">
+            📔 The End 💖
+        </div>
+    </div>
+
+</div>
+
+<script>
+const book = document.getElementById("book");
+
+/* PAGE FLIP */
+const pageFlip = new St.PageFlip(book, {
+    width: book.clientWidth,
+    height: book.clientHeight,
+    size: "stretch",
+    showCover: true,
+    clickEventForward: true,
+    mobileScrollSupport: false,
+    drawShadow: false
+});
+
+pageFlip.loadFromHTML(document.querySelectorAll(".page"));
+
+/* REDIRECT */
+pageFlip.on("flip", (e) => {
+    if (e.data === pageFlip.getPageCount() - 1) {
+        book.style.opacity = "0";
+        setTimeout(() => {
+            window.location.href = "feeling.html";
+        }, 1000);
+    }
+});
+
+/* RESIZE FIX */
+window.addEventListener("resize", () => {
+    pageFlip.update();
+});
+
+/* MUSIC */
+const music = document.getElementById("music");
+function toggleMusic(){
+    if(music.paused){
+        music.play();
+    } else {
+        music.pause();
+    }
+}
+
+/* HEARTS */
+function createHeart(){
+    const heart = document.createElement("div");
+    heart.classList.add("heart");
+    heart.innerText = "💖";
+    heart.style.left = Math.random() * 100 + "vw";
+    heart.style.fontSize = (Math.random() * 15 + 15) + "px";
+    document.body.appendChild(heart);
+    setTimeout(() => heart.remove(), 6000);
+}
+setInterval(createHeart, 800);
+
+/* TYPING FIX */
+document.querySelectorAll(".typing").forEach(p=>{
+    const full = p.innerHTML;
+    p.innerHTML = "";
+    let i=0;
+    function type(){
+        if(i < full.length){
+            if(full.substring(i,i+4) === "<br>"){
+                p.innerHTML += "<br>";
+                i+=4;
+            } else {
+                p.innerHTML += full[i++];
+            }
+            setTimeout(type,20);
+        }
+    }
+    type();
+});
+</script>
+
+</body>
+</html>

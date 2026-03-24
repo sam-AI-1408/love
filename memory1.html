@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>First Meeting</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Poppins", sans-serif;
+}
+
+body {
+    min-height: 100vh;
+    background: linear-gradient(135deg, #ff9ad5, #c77dff);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+}
+
+/* CARD */
+.container {
+    width: 100%;
+    max-width: 380px;
+    background: rgba(255,255,255,0.15);
+    backdrop-filter: blur(12px);
+    border-radius: 20px;
+    padding: 20px;
+    text-align: center;
+    color: white;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+}
+
+/* TITLE */
+h2 {
+    font-size: 22px;
+    margin-bottom: 15px;
+}
+
+/* IMAGE */
+.image-box {
+    width: 100%;
+    height: 280px;
+    border-radius: 15px;
+    overflow: hidden;
+    margin-bottom: 15px;
+}
+
+.image-box img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+/* TEXT */
+.text {
+    font-size: 14px;
+    line-height: 1.6;
+}
+
+/* BUTTON */
+button {
+    margin-top: 20px;
+    padding: 12px;
+    width: 80%;
+    border-radius: 25px;
+    border: none;
+    background: white;
+    color: #c77dff;
+    font-weight: bold;
+    cursor: pointer;
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+    <h2>🌸 First Meeting</h2>
+
+    <div class="image-box">
+        <!-- Replace this image with your own -->
+        <img src="photo/firstmeet.jpeg" alt="memory">
+    </div>
+
+    <div class="text">
+        Mujhe yaad hai woh pal…<br><br>
+
+        Thandi fajar ka waqt tha…<br>
+        Aur meri nazar sirf tum par ruk gayi…<br><br>
+
+        Aisa laga jaise jannat se koi hoor zameen par aayi ho…<br><br>
+
+        Us pal ke baad…<br>
+        Mujhe kisi aur ko dekhne ki zarurat hi nahi padi…
+    </div>
+
+    <button onclick="nextPage()">👉 Next Memory</button>
+
+</div>
+
+<script>
+function nextPage() {
+    window.location.href = "memory2.html"; // next page
+}
+</script>
+
+</body>
+</html>

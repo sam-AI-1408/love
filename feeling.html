@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Your Feelings</title>
+
+<style>
+body{
+    margin:0;
+    height:100vh;
+    background:linear-gradient(135deg,#ff9ad5,#c77dff);
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    font-family:Poppins,sans-serif;
+}
+
+/* CARD */
+.container{
+    width:90%;
+    max-width:420px;
+    background:white;
+    padding:25px;
+    border-radius:20px;
+    box-shadow:0 10px 30px rgba(0,0,0,0.2);
+    text-align:center;
+}
+
+/* TEXT */
+.line{
+    font-size:14px;
+    color:#444;
+    margin-bottom:8px;
+    opacity:0;
+    transform:translateY(10px);
+    animation:fadeIn 0.8s forwards;
+}
+
+/* ANIMATION DELAYS */
+.line:nth-child(1){animation-delay:0.5s;}
+.line:nth-child(2){animation-delay:1s;}
+.line:nth-child(3){animation-delay:1.5s;}
+.line:nth-child(4){animation-delay:2s;}
+.line:nth-child(5){animation-delay:2.5s;}
+.line:nth-child(6){animation-delay:3s;}
+.line:nth-child(7){animation-delay:3.5s;}
+.line:nth-child(8){animation-delay:4s;}
+.line:nth-child(9){animation-delay:4.5s;}
+.line:nth-child(10){animation-delay:5s;}
+.line:nth-child(11){animation-delay:5.5s;}
+.line:nth-child(12){animation-delay:6s;}
+.line:nth-child(13){animation-delay:6.5s;}
+
+@keyframes fadeIn{
+    to{
+        opacity:1;
+        transform:translateY(0);
+    }
+}
+
+/* PROPOSAL */
+.proposal{
+    margin-top:15px;
+    font-size:16px;
+    color:#ff4d94;
+    opacity:0;
+    animation:fadeIn 1s forwards;
+    animation-delay:7s;
+}
+
+/* BUTTONS */
+.buttons{
+    margin-top:20px;
+    display:flex;
+    justify-content:space-around;
+    opacity:0;
+    animation:fadeIn 1s forwards;
+    animation-delay:8s;
+}
+
+button{
+    padding:10px 18px;
+    border:none;
+    border-radius:20px;
+    font-size:14px;
+    cursor:pointer;
+}
+
+.yes{
+    background:#c77dff;
+    color:white;
+}
+
+.no{
+    background:#eee;
+}
+
+/* RESPONSE BOX */
+.response{
+    margin-top:20px;
+    text-align:left;
+    font-size:14px;
+    line-height:1.6;
+    color:#444;
+}
+
+/* SIGNATURE */
+.signature{
+    margin-top:15px;
+    text-align:right;
+    font-weight:bold;
+    color:#c77dff;
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+    <!-- FEELINGS -->
+    <div class="line">Tum puchogi…</div>
+    <div class="line">Main tumhe itna khaas kyun maanta hoon…</div>
+    <div class="line">Sach kahu…</div>
+    <div class="line">Mere paas iska koi perfect jawab nahi hai…</div>
+    <div class="line">Bas itna jaanta hoon…</div>
+    <div class="line">Ki tum alag ho…</div>
+    <div class="line">Meri zindagi mein khushiyan bhi hain…</div>
+    <div class="line">Par unse zyada darr bhi hai…</div>
+    <div class="line">Kabhi suna ki tum kisi aur ko pasand karti ho…</div>
+    <div class="line">Isliye main hamesha thoda door raha…</div>
+    <div class="line">Main sab kuch kehna chahta tha…</div>
+    <div class="line">Par kabhi himmat nahi hui…</div>
+    <div class="line">Isliye… Aaj main yeh sab keh raha hoon…</div>
+
+    <!-- PROPOSAL -->
+    <div class="proposal">
+        💍 Aaj… iss khaas din par…<br><br>
+        Kya tum meri zindagi ke aakhir tak mera saath dogi…?
+    </div>
+
+    <!-- BUTTONS -->
+    <div class="buttons">
+        <button class="yes" onclick="yesClick()">Yes 💖</button>
+        <button class="no" onclick="noClick()">No 💔</button>
+    </div>
+
+    <!-- RESPONSE -->
+    <div class="response" id="response"></div>
+
+</div>
+
+<script>
+function yesClick(){
+    document.getElementById("response").innerHTML = `
+    Mujhe nahi pata future kya hoga…<br><br>
+    Par main yeh wada karta hoon…<br><br>
+    Ki main hamesha tumhare saath rahunga…<br>
+    Tumhari khushi mein…<br>
+    Tumhari kamiyabi mein…<br>
+    Aur tumhare har gham mein…<br><br>
+    Main tumhe kabhi akela nahi chhodunga… ❤️
+    <div class="signature">Hamesha tumhara…<br>S. Abdul Hameed 💖</div>
+    `;
+}
+
+function noClick(){
+    document.getElementById("response").innerHTML = `
+    Mera intention tumhe disturb karna nahi tha…<br><br>
+    Main bas apne dil ki baat kehna chahta tha…<br><br>
+    Tum meri zindagi mein aayi…<br>
+    Aur jo yaadein di…<br><br>
+    Main unke saath hi poori zindagi khushi se guzar dunga…<br><br>
+    Happy Birthday once again ❤️
+    <div class="signature">Hamesha tumhara…<br>S. Abdul Hameed 💖</div>
+    `;
+}
+</script>
+
+</body>
+</html>
